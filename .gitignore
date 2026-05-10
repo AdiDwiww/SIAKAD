@@ -1,0 +1,12 @@
+node_modules/
+vendor/
+.env
+.idea/
+.vscode/
+*.log
+
+# Ignore uploaded assets (but keep the default avatar if tracked)
+/uploads/*
+!/uploads/.htaccess
+!/uploads/avatar.png
+!/uploads/dummy.txt
